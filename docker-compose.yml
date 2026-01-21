@@ -14,7 +14,6 @@ services:
 
   web:
     build: ./django
-    # Вказуємо робочу директорію, де лежить manage.py
     working_dir: /app/my_best_ever_site
     command: >
       sh -c "python manage.py collectstatic --noinput &&
