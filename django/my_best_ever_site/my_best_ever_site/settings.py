@@ -21,9 +21,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/4.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = ((os.environ.get("SECRET_KEY", "fallback-if-not-set")) | 'django-insecure-975z@8)1!8b6hf-#fn6^wb#6c%h2mk^*i=)ef-(g!66o^num%i')
-
-# TODO: Запустити docker-compose up --build
+SECRET_KEY = (os.environ.get("SECRET_KEY", "fallback-if-not-set"))  # 'django-insecure-975z@8)1!8b6hf-#fn6^wb#6c%h2mk^*i=)ef-(g!66o^num%i'
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = int(os.environ.get("DEBUG", default=0))
